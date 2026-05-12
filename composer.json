@@ -1,0 +1,17 @@
+{
+    "name": "romchik38/php-api",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Romchik38",
+            "email": "pomahehko.c@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Romchik38\\Api\\": "src/"
+        }
+    },
+    "require": {}
+}
