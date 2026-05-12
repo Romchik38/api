@@ -6,11 +6,12 @@ namespace Romchik38\Api;
 
 use JsonSerializable;
 
-final class SuccessDto extends Dto
+final class SuccessDto extends AbstractDto
 {
     public function __construct(
         public readonly JsonSerializable $data,
-    ) {}
+    ) {
+    }
 
     public function jsonSerialize(): mixed
     {

@@ -13,5 +13,21 @@
             "Romchik38\\Api\\": "src/"
         }
     },
-    "require": {}
+    "require-dev": {
+        "phpstan/phpstan": "*",
+        "laminas/laminas-coding-standard": "*"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "cs-check": "phpcs",
+        "cs-fix": "phpcbf",
+        "tests": [
+            "vendor/bin/phpstan",
+            "composer cs-check"
+        ]
+    }
 }

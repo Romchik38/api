@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<ruleset name="romchik38/php-api">
+    <rule ref="LaminasCodingStandard"/>
+    <file>src</file>
+</ruleset>

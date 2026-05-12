@@ -6,7 +6,7 @@ namespace Romchik38\Api;
 
 use JsonSerializable;
 
-abstract class Dto implements JsonSerializable
+abstract class AbstractDto implements JsonSerializable
 {
     public const STATUS_FIELD = 'status';
 

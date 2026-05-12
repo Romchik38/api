@@ -6,9 +6,9 @@ namespace Romchik38\Api;
 
 use InvalidArgumentException;
 
-final class ErrorDto extends Dto
+final class ErrorDto extends AbstractDto
 {
-    /** @throws InvalidArgumentException On blank message */
+    /** @throws InvalidArgumentException On blank message. */
     public function __construct(
         public readonly string $errorMessage
     ) {
