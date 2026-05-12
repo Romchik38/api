@@ -1,5 +1,6 @@
 {
     "name": "romchik38/php-api",
+    "description": "Framework-independent PHP library for standardized API responses",
     "type": "library",
     "license": "MIT",
     "authors": [
@@ -17,6 +18,9 @@
         "psr-4": {
             "Romchik38\\Api\\Tests\\": "tests/"
         }
+    },
+    "require": {
+        "php": ">=8.1"
     },
     "require-dev": {
         "phpstan/phpstan": "*",
